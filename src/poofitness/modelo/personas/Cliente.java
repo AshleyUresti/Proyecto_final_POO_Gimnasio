@@ -3,7 +3,11 @@ package poofitness.modelo.personas;
 /**
  * Clase abstracta para quienes usan las instalaciones (Socio y Visitante).
  */
+
+//HERENCIA:
 public abstract class Cliente extends Persona {
+
+    protected int idCliente;
 
     public Cliente(String nombre, String telefono) {
         super(nombre, telefono);

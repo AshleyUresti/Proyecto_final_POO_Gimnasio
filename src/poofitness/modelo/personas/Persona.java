@@ -6,11 +6,13 @@ import java.time.LocalDate;
  * Clase base abstracta de todas las personas del sistema.
  * Concentra los datos comunes (herencia).
  */
+
+// ABSTRACCIÓN:
 public abstract class Persona {
 
-    private String nombre;
-    private String telefono;
-    private LocalDate fechaRegistro;
+    protected String nombre;
+    protected String telefono;
+    protected LocalDate fechaRegistro;
 
     public Persona(String nombre, String telefono) {
         this.nombre = nombre;
@@ -18,6 +20,7 @@ public abstract class Persona {
         this.fechaRegistro = LocalDate.now();
     }
 
+    //ENCAPSULACIÓN:
     public String getNombre() {
         return nombre;
     }

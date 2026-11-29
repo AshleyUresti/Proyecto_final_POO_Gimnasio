@@ -1,4 +1,4 @@
-# POO Fitness — Sistema de Gestión para Gimnasio (Entrega 1)
+# POO Fitness — Sistema de Gestión para Gimnasio 
 
 > **Asignatura:** Diseño y Programación Orientada a Objetos  
 > **Estado:** Borrador — Entrega 1  
@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Investigación y Reglas del Negocio
+## 1. Investigación y Reglas del Negocio (Entrega 1)
 
 ### 1.1 Descripción del Dominio
 
@@ -115,9 +115,9 @@ El enlace abre la versión más reciente del archivo almacenado en Google Drive.
 
 ---
 
-## Entrega 2. Modelado y fundamentos técnicos
+## 4. Modelado y fundamentos técnicos (Entrega 2)
 
-### 2.1 Estructura de packages
+### 4.1 Estructura de packages
 
 ```
 
@@ -168,4 +168,28 @@ poofitness/                      <- nombre del proyecto
 └── README.md
 
 ```
+### 4.2 Justificación de los paquetes
+
+| Nombre del paquete | ¿Para qué sirve? |
+|---|---|
+| poofitness | Paquete raíz del proyecto. Agrupa todo el código fuente de POO Fitness bajo un mismo espacio de nombres. |
+| app | Punto de entrada y capa de interfaz: contiene `Main` y `MenuConsola`, por donde el recepcionista interactúa con el sistema. Solo pide datos y muestra resultados; no contiene lógica de negocio. |
+| docs | Documentación del proyecto: diagramas UML. |
+| excepciones | Excepciones propias que representan el incumplimiento de reglas de negocio (por ejemplo, stock insuficiente o membresía vencida). |
+| modelo | Núcleo del sistema: contiene las clases del dominio del gimnasio, organizadas en subpaquetes por tema. |
+| acceso | Control de acceso al gimnasio: resultado de la verificación (quién es y si puede entrar) y horario de atención. |
+| actividades | Actividades del gimnasio: clases grupales (con su tipo y estado) y planes de ejercicio de los socios. |
+| gestion | Clase `Gimnasio`, que coordina a los demás componentes (socios, ventas, clases y personal) sin concentrar la lógica de cada uno. |
+| membresias | Jerarquía de membresías: `Membresia` abstracta y sus tipos (semanal, mensual y anual), que calculan costo y vigencia de forma polimórfica. |
+| pagos | Registro de pagos y de visitas pagadas por los visitantes. |
+| personas | Jerarquía de personas: `Persona` abstracta, de la que derivan clientes (socio y visitante), empleados (recepcionista y entrenador) y el dueño. |
+| promociones | Promociones aplicables a las membresías: `Promocion` abstracta y `DescuentoEstudiante`, pensadas para agregar nuevas promociones sin modificar `Membresia`. |
+| ventas | Venta de bebidas energéticas y control de sus existencias (stock). |
+| test | Pruebas que verifican el cumplimiento de las reglas de negocio (por ejemplo, no vender sin stock o no permitir el acceso con membresía vencida). |
+
+> **Nota: docs y test no son paquetes de Java como tal, sino carpetas del proyecto.**
+
 ---
+
+### 5. Clases base y encapsulación
+Implementación de clases con atributos protected, constructores y métodos getters/setters.
