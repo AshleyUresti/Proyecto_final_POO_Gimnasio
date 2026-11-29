@@ -6,7 +6,7 @@ package poofitness.modelo.personas;
 public class Socio extends Cliente {
 
     // TODO: Membresia membresia;   (una sola vigente a la vez, RN-04)
-    // TODO: Entrenador entrenador; (0..1 a la vez, RN-07)
+    // TODO: Entrenador entrenador; (RN-07)
 
     public Socio(String nombre, String telefono) {
         super(nombre, telefono);
