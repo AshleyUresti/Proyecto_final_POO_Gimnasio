@@ -121,9 +121,9 @@ El enlace abre la versión más reciente del archivo almacenado en Google Drive.
 
 ```
 
-poofitnes/                      <- nombre del proyecto
+poofitness/                      <- nombre del proyecto
 ├── src/
-│   └── poofitnes/              <- package raíz
+│   └── poofitness/              <- package raíz
 │       ├── app/
 │       │   ├── Main.java
 │       │   └── MenuConsola.java
