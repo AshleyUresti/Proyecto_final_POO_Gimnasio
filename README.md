@@ -191,5 +191,85 @@ poofitness/                      <- nombre del proyecto
 
 ---
 
-### 5. Clases base y encapsulación
+## 5. Clases base y encapsulación - Trazabilidad
 Implementación de clases con atributos protected, constructores y métodos getters/setters.
+
+- Fragmento de clase `Persona`
+```
+// ABSTRACCIÓN:
+public abstract class Persona {
+
+    protected String nombre;
+    protected String telefono;
+    protected LocalDate fechaRegistro;
+
+    public Persona(String nombre, String telefono) {
+        this.nombre = nombre;
+        this.telefono = telefono;
+        this.fechaRegistro = LocalDate.now();
+    }
+
+    //ENCAPSULACIÓN:
+    public String getNombre() {
+        return nombre;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public String getTelefono() {
+        return telefono;
+    }
+
+    public void setTelefono(String telefono) {
+        this.telefono = telefono;
+    }
+
+    public LocalDate getFechaRegistro() {
+        return fechaRegistro;
+    }
+}
+```
+
+- Fragmento de clase `Cliente` y `Empleado`
+```
+//HERENCIA:
+public abstract class Cliente extends Persona {
+
+    protected int idCliente;
+
+    public Cliente(String nombre, String telefono) {
+        super(nombre, telefono);
+    }
+    
+//HERENCIA:
+public abstract class Empleado extends Persona {
+
+    protected int idEmpleado;
+    protected boolean activo;
+
+    public Empleado(String nombre, String telefono) {
+        super(nombre, telefono);
+    }
+```
+## 6. Herencia
+Jerarquía de herencia (extends)
+
+![Jerarquia Persona](img.png)
+
+Atributos/métodos que comparten:
+
+---
+## 7. Trazabilidad 
+Identificación de conceptos
+
+|Concepto|Archivo donde aparece por primera vez|
+|---|---|
+|Abstracción|
+|Encapsulación|
+|Herencia|
+|Composición|
+---
+
+## 8. Funcionalidad Completa (Entrega 3)
