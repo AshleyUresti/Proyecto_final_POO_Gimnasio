@@ -14,6 +14,7 @@ public abstract class Persona {
     protected String telefono;
     protected LocalDate fechaRegistro;
 
+    // UML Persona(nombre: String, telefono: String, fechaRegistro: LocalDate)
     public Persona(String nombre, String telefono) {
         this.nombre = nombre;
         this.telefono = telefono;
@@ -25,19 +26,20 @@ public abstract class Persona {
         return nombre;
     }
 
-    public void setNombre(String nombre) {
-        this.nombre = nombre;
-    }
-
     public String getTelefono() {
         return telefono;
+    }
+
+    public LocalDate getFechaRegistro() {
+        return fechaRegistro;
     }
 
     public void setTelefono(String telefono) {
         this.telefono = telefono;
     }
 
-    public LocalDate getFechaRegistro() {
-        return fechaRegistro;
-    }
+    /* Pendientes del UML
+    public abstract String obtenerRol()
+    public String toString()
+     */
 }

@@ -1,20 +1,29 @@
 package poofitness.modelo.personas;
 
+import java.time.LocalDate;
 /**
  * Cliente con membresia. Accede mientras su membresia este vigente (RN-01).
  */
 public class Socio extends Cliente {
 
-    // TODO: Membresia membresia;   (una sola vigente a la vez, RN-04)
-    // TODO: Entrenador entrenador; (RN-07)
+    private boolean esEstudiante;
+    private boolean credencialVigente;
 
-    public Socio(String nombre, String telefono) {
-        super(nombre, telefono);
+    public Socio(int idCliente, String nombre, String telefono, LocalDate fechaRegistro, boolean esEstudiante) {
+        super(idCliente, nombre, telefono, fechaRegistro);
+        this.esEstudiante = esEstudiante;
     }
-
-    @Override
-    public boolean puedeAcceder() {
-        // TODO: verificar que la membresia este vigente
-        throw new UnsupportedOperationException("Pendiente de implementar");
-    }
+    
+    /*
+    public boolean esEstudiante()
+    public boolean tieneCredencialVigente()
+    public void setCredencialVigente(boolean vigente)
+    public boolean tieneMembresiaVigente()
+    public void contratarMembresia(Membresia membresia)
+    public void renovarMembresia(Membresia membresia)
+    public void asignarEntrenador(Entrenador entrenador)
+    public ResultadoAcceso verificarAcceso(LocalDateTime fechaHora)
+    public String obtenerRol()
+    public String toString()
+    */
 }

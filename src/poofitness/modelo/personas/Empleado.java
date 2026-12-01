@@ -10,9 +10,15 @@ public abstract class Empleado extends Persona {
     protected int idEmpleado;
     protected boolean activo;
 
+    // UML Empleado(idEmpleado: int, nombre: String, telefono: String, fechaRegistro: LocalDate)
     public Empleado(String nombre, String telefono) {
         super(nombre, telefono);
     }
 
-    // TODO: atributos y metodos comunes del personal, segun el UML
+    /* Pendientes del UML
+    public void getIdEmpleado()
+    public boolean isActivo()
+    public void setActivo(boolean activo)
+    public String toString()
+     */
 }
