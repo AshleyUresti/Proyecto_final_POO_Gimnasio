@@ -101,6 +101,13 @@ public class Gimnasio {
         registrado.registrarVisita(visita);
     }
 
+    /**
+     * Busca un visitante por id. Devuelve null si no existe.
+     */
+    public Visitante consultarVisitante(int id) {
+        return buscarVisitante(id);
+    }
+
     // ---------- Acceso (RF-05) ----------
 
     /**
@@ -131,6 +138,20 @@ public class Gimnasio {
             throw new IllegalArgumentException("Ya existe una clase con el id " + clase.getIdClase());
         }
         clases.add(clase);
+    }
+
+    /**
+     * Busca una clase por id. Devuelve null si no existe.
+     */
+    public ClaseGrupal consultarClase(int id) {
+        return buscarClase(id);
+    }
+
+    /**
+     * Devuelve una copia de la lista de clases.
+     */
+    public List<ClaseGrupal> consultarClases() {
+        return new ArrayList<>(clases);
     }
 
     public void cancelarClase(int id) {
