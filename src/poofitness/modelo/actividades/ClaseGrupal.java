@@ -34,14 +34,16 @@ public class ClaseGrupal {
             this.horaFin = horaFin;
             this.estado = EstadoClase.PROGRAMADA;
 
-            // Pendiente por dependencia:
-            // this.entrenador = Pendiente
-            // this.socios = new ArrayList<>()
+            /* Pendiente por dependencia
+            this.entrenador = Pendiente;
+            this.socios = new ArrayList<>();
+            */
     }
 
-    // Pendiente por dependencia
-    // public void asignarEntrenador(Entrenador entrenador)
-    // public void inscribirSocio(Socio socio)
+    /* Pendiente por dependencia
+    public void asignarEntrenador(Entrenador entrenador)
+    public void inscribirSocio(Socio socio)
+    */
     public void modificarHorario(LocalDateTime inicio, LocalDateTime fin){
         if (inicio == null || fin == null) {
             throw new IllegalArgumentException("El horario no puede contener horas nulas");
@@ -64,10 +66,14 @@ public class ClaseGrupal {
         this.estado = EstadoClase.CANCELADA;
     }
 
-    // Pendiente por dependencia
-    // public Entrenador getEntrenador()
-    // public List<Socio> getSocios()
+    public int getIdClase(){
+        return idClase;
+    }
 
+    /* Pendiente por dependencia
+    public Entrenador getEntrenador()
+    public List<Socio> getSocios()
+    */
     @Override
     public String toString(){
         return "Clase grupal #" + idClase +
