@@ -37,3 +37,5 @@ build/
 dist/
 # Visual Studio Code specific files
 vscode/
+# Test
+target\
