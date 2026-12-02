@@ -61,8 +61,14 @@ public abstract class Membresia {
      */
     public void renovar() {
         LocalDate hoy = LocalDate.now();
-        this.fechaInicio = fechaVencimiento.isAfter(hoy) ? fechaVencimiento.plusDays(1) : hoy;
-        this.fechaVencimiento = calcularVigencia(fechaInicio);
+        if (fechaVencimiento.isAfter(hoy)) {
+            // Aun vigente: se conserva el inicio para que el socio no pierda acceso
+            // y el nuevo periodo se cuenta desde el dia siguiente al vencimiento actual.
+            this.fechaVencimiento = calcularVigencia(fechaVencimiento.plusDays(1));
+        } else {
+            this.fechaInicio = hoy;
+            this.fechaVencimiento = calcularVigencia(hoy);
+        }
         this.pagada = false;
     }
 

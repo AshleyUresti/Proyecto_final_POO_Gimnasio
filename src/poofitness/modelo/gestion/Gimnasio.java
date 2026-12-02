@@ -113,9 +113,9 @@ public class Gimnasio {
         if (registrado == null) {
             visitante.registrarVisita(visita);
             visitantes.add(visitante);
-        } else {
-            registrado.registrarVisita(visita);
+            return visitante;
         }
+        registrado.registrarVisita(visita);
         return registrado;
     }
 
