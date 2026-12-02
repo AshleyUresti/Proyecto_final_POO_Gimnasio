@@ -5,9 +5,17 @@ package poofitness.modelo.personas;
  */
 public class Recepcionista extends Empleado {
 
+    // UML Recepcionista(idEmpleado: int, nombre: String, telefono: String, fechaRegistro: LocalDate)
     public Recepcionista(String nombre, String telefono) {
         super(nombre, telefono);
     }
 
-    // TODO: metodos propios segun el UML
+    /* Pendientes del UML
+    public String getTurno()
+    public void setTurno(String turno)
+    public String informarHorario()
+    public double aplicarDescuento(Membresia membresia, Promocion promocion)
+    public String obtenerRol()
+    public String toString()
+     */
 }

@@ -6,9 +6,20 @@ package poofitness.modelo.personas;
  */
 public class Dueño extends Persona {
 
+    private int idDueño;
+
+    // UML Dueño(idDueño: int, nombre: String, telefono: String, fechaRegistro: LocalDate)
     public Dueño(String nombre, String telefono) {
         super(nombre, telefono);
     }
 
-    // TODO: metodos propios segun el UML
+    /* Pendientes del UML
+    public void darDeAltaEmpleado(Empleado empleado)
+    public void asignarEmpleado(Empleado empleado)
+    public List<Empleado> consultarEmpleados()
+    public void actualizarEmpleado(Empleado empleado)
+    public void darDeBajaEmpleado(Empleado empleado)
+    public String obtenerRol()
+    public String toString()
+     */
 }

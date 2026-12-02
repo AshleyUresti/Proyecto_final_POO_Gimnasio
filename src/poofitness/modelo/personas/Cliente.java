@@ -9,13 +9,14 @@ public abstract class Cliente extends Persona {
 
     protected int idCliente;
 
+    // UML Cliente(idCliente: int, nombre: String, telefono: String, fechaRegistro: LocalDate)
     public Cliente(String nombre, String telefono) {
         super(nombre, telefono);
     }
 
-    /**
-     * Verifica si el cliente puede ingresar al gimnasio.
-     * Polimorfismo: cada tipo de cliente lo resuelve a su manera (RN-01, RN-03).
-     */
-    public abstract boolean puedeAcceder();
+    /* Pendientes del UML
+    public void getIdCliente()
+    public abstract ResultadoAcceso verificarAcceso(LocalDateTime fechaHora)
+    public String toString()
+    */
 }
