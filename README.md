@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Investigación y Reglas del Negocio (Entrega 1)
+## 1. Investigación y Reglas del Negocio
 
 ### 1.1 Descripción del Dominio
 
@@ -115,7 +115,7 @@ El enlace abre la versión más reciente del archivo almacenado en Google Drive.
 
 ---
 
-## 4. Modelado y fundamentos técnicos (Entrega 2)
+## 4. Modelado y fundamentos técnicos
 
 ### 4.1 Estructura de packages
 
@@ -293,7 +293,7 @@ Identificación de conceptos
 |---|---|
 |Abstracción| Membresia.java - Promocion.java
 |Encapsulación| Persona.java - Gimnasio.java - Bebida.java - ResultadoAcceso.java - HorarioAtencion - Membresia.java - Pago.java - Visita.java - Promocion.java - Venta.java
-|Herencia| MembresiaSemanal - MembresiaMensual - MembresiaAnual - Cliente.java - Empleado.java - Persona.java - DescuentoEstudiante.java - 
+|Herencia| MembresiaSemanal - MembresiaMensual - MembresiaAnual - Cliente.java - Empleado.java - Persona.java - DescuentoEstudiante.java
 |Composición| Visitante
 ---
 
