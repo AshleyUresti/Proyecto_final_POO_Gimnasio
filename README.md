@@ -161,9 +161,6 @@ poofitness/                      <- nombre del proyecto
 │           │   └── Venta.java
 │           ├── gestion/
 │           │   └── Gimnasio.java
-│           ├── docs/
-│           ├── test/
-│           ├── excepciones/
 │           └──.gitignore 
 └── README.md
 
