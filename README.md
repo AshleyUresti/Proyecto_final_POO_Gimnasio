@@ -258,8 +258,32 @@ Jerarquía de herencia (extends)
 
 ![Jerarquia Persona](img.png)
 
-Atributos/métodos que comparten:
+### Atributos/métodos que comparten:
 
+**Herencia y Elementos Compartidos en el Modelo (`Persona`)**
+
+Las subclases `Cliente`, `Dueno` y `Empleado` heredan de la clase abstracta `Persona`. Gracias a la herencia, comparten y gestionan los siguientes atributos y métodos:
+   
+   **Atributos heredados (`protected` `#`)**
+   - `nombre: String`
+   - `telefono: String`
+   - `fechaRegistro: LocalDate`
+
+   **Métodos heredados y compartidos (`public` `+`)**
+   
+   Métodos concretos heredados directamente (`Cliente`, `Dueno` y `Empleado`):
+   - `getNombre(): String`
+   - `getTelefono(): String`
+   - `getFechaRegistro(): LocalDate`
+   - `setTelefono(telefono: String): void`
+
+   Método abstracto (`obtenerRol(): String {abstract}`):
+   - Todas las subclases heredan la firma del método desde `Persona`, pero cada una debe implementarlo según su propio rol
+   
+   (`Dueno` ya lo declara explícitamente; `Cliente` y `Empleado` son clases abstractas, por lo que pueden implementarlo o delegarlo a sus propias subclases).
+
+   Método sobrescrito (`toString(): String`):
+   - Está definido en `Persona` y también en `Cliente`, `Dueno` y `Empleado`.
 
 ---
 ## 7. Trazabilidad 
