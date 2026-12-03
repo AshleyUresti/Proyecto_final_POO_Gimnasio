@@ -289,11 +289,11 @@ Las subclases `Cliente`, `Dueno` y `Empleado` heredan de la clase abstracta `Per
 ## 7. Trazabilidad 
 Identificación de conceptos
 
-|Concepto|Archivo donde aparece por primera vez|
+|Concepto|Archivo donde aparecen|
 |---|---|
 |Abstracción| Membresia.java - Promocion.java
-|Encapsulación| Persona.java - Gimnasio.java - Bebida.java
-|Herencia| MembresiaSemanal - MembresiaMensual - MembresiaAnual
+|Encapsulación| Persona.java - Gimnasio.java - Bebida.java - ResultadoAcceso.java - HorarioAtencion - Membresia.java - Pago.java - Visita.java - Promocion.java - Venta.java
+|Herencia| MembresiaSemanal - MembresiaMensual - MembresiaAnual - Cliente.java - Empleado.java - Persona.java - DescuentoEstudiante.java - 
 |Composición| Visitante
 ---
 
