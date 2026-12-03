@@ -1,7 +1,7 @@
 # POO Fitness — Sistema de Gestión para Gimnasio 
 
 > **Asignatura:** Diseño y Programación Orientada a Objetos  
-> **Estado:** Borrador — Entrega 1  
+> **Estado:** Finalizado  
 > **Dominio:** Gimnasio *"POO Fitness"* (Coatzacoalcos, Veracruz)
 
 ---
@@ -260,16 +260,20 @@ Jerarquía de herencia (extends)
 
 Atributos/métodos que comparten:
 
+
 ---
 ## 7. Trazabilidad 
 Identificación de conceptos
 
 |Concepto|Archivo donde aparece por primera vez|
 |---|---|
-|Abstracción|
-|Encapsulación|
-|Herencia|
-|Composición|
+|Abstracción| Membresia.java - Promocion.java
+|Encapsulación| Persona.java - Gimnasio.java - Bebida.java
+|Herencia| MembresiaSemanal - MembresiaMensual - MembresiaAnual
+|Composición| Visitante
 ---
 
-## 8. Funcionalidad Completa (Entrega 3)
+## 8. Enlace video: 
+
+> muchas gracias :)
+---
